@@ -30,7 +30,7 @@ After installation, restart your terminal so the `uv` command is available.
 
    ```bash
    git clone <repo-url>
-   cd openai_api
+   cd openai-template
    ```
 
 2. **Install dependencies**
